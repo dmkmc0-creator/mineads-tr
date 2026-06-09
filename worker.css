@@ -1,0 +1,342 @@
+/* ===================================
+   MINEADS WORKER PROGRAM CSS EXTRAS
+   =================================== */
+
+/* ---- SVG Icon Variants ---- */
+.ws-icon-svg {
+    width: 52px;
+    height: 52px;
+    background: rgba(255, 184, 0, 0.08);
+    border: 1px solid rgba(255, 184, 0, 0.15);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px;
+    transition: var(--transition);
+}
+
+.ws-icon-svg svg {
+    stroke: var(--gold);
+}
+
+.worker-step:hover .ws-icon-svg {
+    background: rgba(255, 184, 0, 0.15);
+    box-shadow: 0 0 16px rgba(255, 184, 0, 0.15);
+}
+
+.adv-icon-svg {
+    width: 52px;
+    height: 52px;
+    background: rgba(255, 184, 0, 0.08);
+    border: 1px solid rgba(255, 184, 0, 0.15);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    transition: var(--transition);
+}
+
+.adv-icon-svg svg {
+    stroke: var(--gold);
+}
+
+.advantage-card:hover .adv-icon-svg {
+    background: rgba(255, 184, 0, 0.15);
+    box-shadow: 0 0 16px rgba(255, 184, 0, 0.15);
+}
+
+.target-icon-svg {
+    width: 68px;
+    height: 68px;
+    background: rgba(255, 184, 0, 0.08);
+    border: 1px solid rgba(255, 184, 0, 0.15);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    transition: var(--transition);
+}
+
+.target-icon-svg svg {
+    stroke: var(--gold);
+}
+
+.target-card:hover .target-icon-svg {
+    background: rgba(255, 184, 0, 0.15);
+    box-shadow: 0 0 24px rgba(255, 184, 0, 0.15);
+}
+
+.worker-hero {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    padding: 140px 0 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+.worker-hero .hero-bg-grid {
+    background-image:
+        linear-gradient(rgba(100, 100, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(100, 100, 255, 0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+}
+
+.worker-hero .orb-1 {
+    background: rgba(100, 80, 255, 0.15);
+}
+
+.worker-hero .orb-2 {
+    background: rgba(255, 184, 0, 0.08);
+}
+
+.worker-roles {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.role-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border-subtle);
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.role-badge:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+    transform: translateY(-2px);
+}
+
+/* Advantages grid */
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.advantage-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius);
+    padding: 28px;
+    transition: var(--transition);
+}
+
+.advantage-card:hover {
+    border-color: var(--border);
+    transform: translateY(-4px);
+}
+
+.adv-icon {
+    font-size: 2rem;
+    margin-bottom: 14px;
+}
+
+.advantage-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.advantage-card p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Worker Steps */
+.worker-steps {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
+
+.worker-step {
+    text-align: center;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius);
+    padding: 24px 16px;
+    position: relative;
+    transition: var(--transition);
+}
+
+.worker-step:hover {
+    border-color: var(--border);
+    transform: translateY(-4px);
+}
+
+.worker-step::after {
+    content: '→';
+    position: absolute;
+    right: -14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--gold);
+    font-size: 1.2rem;
+    z-index: 1;
+}
+
+.worker-step:last-child::after {
+    display: none;
+}
+
+.ws-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--gold);
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.ws-icon {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.worker-step h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.worker-step p {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+/* Target audience */
+.target-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.target-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius);
+    padding: 32px;
+    text-align: center;
+    transition: var(--transition);
+}
+
+.target-card:hover {
+    border-color: var(--border);
+    transform: translateY(-4px);
+}
+
+.target-icon {
+    font-size: 3rem;
+    margin-bottom: 16px;
+}
+
+.target-card h3 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.target-card p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* FAQ Accordion */
+.faq-list {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.faq-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.faq-item.open {
+    border-color: var(--border);
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: var(--transition);
+}
+
+.faq-question:hover {
+    color: var(--gold);
+}
+
+.faq-arrow {
+    transition: var(--transition);
+    color: var(--text-muted);
+}
+
+.faq-item.open .faq-arrow {
+    transform: rotate(180deg);
+    color: var(--gold);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+.faq-item.open .faq-answer {
+    max-height: 200px;
+}
+
+.faq-answer p {
+    padding: 0 24px 20px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+    .worker-steps {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .worker-step::after {
+        display: none;
+    }
+
+    .target-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .worker-steps {
+        grid-template-columns: 1fr;
+    }
+}
